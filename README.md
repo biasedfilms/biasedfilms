@@ -57,7 +57,7 @@
 
 <details>
 
-<summary>&nbsp;<b>the stack</b>&nbsp;—&nbsp;what am I breaking today?</summary>
+<summary>&nbsp;<b>the stack</b>&nbsp;·&nbsp;what am I breaking today?</summary>
 
 <br/>
 
@@ -93,8 +93,8 @@
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [`Xandro`](https://github.com/biasedfilms/xandro) | Personal productivity dashboard and digital workspace built around information, tools, and a personalized workflow. | `JavaScript` · `Web` · `UI/UX` |
-| [`Velora`](https://github.com/biasedfilms/velora) | Privacy-first personal budgeting concept focused on local-first financial tracking, budgets, goals, and spending insights. | `Web` · `Local-first` |
+| [`Xandro`](https://github.com/biasedfilms/xandro) | My daily dashboard for tasks, notes and the weather. | `JavaScript` · `Web` · `UI/UX` |
+| [`Velora`](https://github.com/biasedfilms/velora) | A budget tracker that keeps expenses and savings goals in your browser. | `Web` · `Local-first` |
 | [`More`](https://github.com/biasedfilms?tab=repositories) | Experiments, coursework, prototypes, and whatever I'm currently obsessed with. | `∞` |
 
 </div>
